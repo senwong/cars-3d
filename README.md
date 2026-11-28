@@ -1,18 +1,18 @@
-# 汽车 3D 展厅（cars）
+# 汽车 3D 展厅（cars-3d）
 
 基于 Google `<model-viewer>` 构建的手机端适配多品牌汽车三维模型网页，支持品牌/车系与历代车型切换、单指旋转、双指缩放、预设视角、自动旋转、AR 看车与本地 `.glb` 预览，并已配置 GitHub Actions 自动部署到 GitHub Pages。
 
 ## 1. 部署到 GitHub Pages
 
-1. 在 GitHub 上创建一个名为 `cars` 的空仓库（不要勾选初始化 README / .gitignore）。
+1. 在 GitHub 上创建一个名为 `cars-3d` 的空仓库（不要勾选初始化 README / .gitignore）。
 2. 在项目根目录推送代码：
    ```bash
-   git remote add origin git@github.com:senwong/cars.git
+   git remote add origin git@github.com:senwong/cars-3d.git
    git push -u origin main
    ```
 3. 打开仓库的 **Settings → Pages**，将 **Build and deployment → Source** 设为 **GitHub Actions**。
 4. 等待 Actions 运行完成后，即可通过手机浏览器访问：
-   `https://senwong.github.io/cars/`
+   `https://senwong.github.io/cars-3d/`
 
 ## 2. 目录结构与放入模型
 
