@@ -94,11 +94,12 @@
         "shortLabel": "992 现款",
         "name": "Porsche 911 (992)",
         "years": "2019–至今",
-        "variant": "Carrera / Targa / GT3 RS",
+        "variant": "Carrera 4S / Targa / GT3 RS",
         "engine": "3.0T / 4.0L 自然吸气",
         "power": "385–650 PS",
         "highlight": "全系标配宽体车身与贯穿式尾灯，GT3 RS 更是将主动空气动力学推向极致。",
         "modelUrl": "./models/porsche-911/992.glb",
+        "credit": "Lionsharp Studios (Sketchfab, CC BY-SA 4.0)",
         "demoUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/ToyCar/glTF-Binary/ToyCar.glb"
       }
     ]
@@ -143,6 +144,19 @@
         "power": "830 PS",
         "highlight": "紧凑中置后驱比例致敬经典 250 LM，首次在法拉利公路跑车上采用 V6 混动架构。",
         "modelUrl": "./models/ferrari/296-gtb.glb",
+        "demoUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/ToyCar/glTF-Binary/ToyCar.glb"
+      },
+      {
+        "id": "458",
+        "shortLabel": "458 Italia",
+        "name": "Ferrari 458 Italia",
+        "years": "2009–2015",
+        "variant": "458 Italia / Speciale",
+        "engine": "4.5L 自然吸气 V8",
+        "power": "570 PS",
+        "highlight": "法拉利最后一代中置自然吸气 V8 跑车，9000 转红线与宾尼法利纳经典线条备受推崇。",
+        "modelUrl": "./models/ferrari/458.glb",
+        "credit": "Three.js Examples",
         "demoUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/ToyCar/glTF-Binary/ToyCar.glb"
       }
     ]
@@ -210,18 +224,6 @@
         "demoUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/ToyCar/glTF-Binary/ToyCar.glb"
       },
       {
-        "id": "aventador",
-        "shortLabel": "Aventador",
-        "name": "Lamborghini Aventador",
-        "years": "2011–2022",
-        "variant": "LP 700-4 / SVJ",
-        "engine": "6.5L L539 自然吸气 V12",
-        "power": "700–770 PS",
-        "highlight": "碳纤维单体壳座舱搭配高转自吸 V12 与推杆式悬挂，SVJ 曾创下纽北量产车纪录。",
-        "modelUrl": "./models/lamborghini/aventador.glb",
-        "demoUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/ToyCar/glTF-Binary/ToyCar.glb"
-      },
-      {
         "id": "revuelto",
         "shortLabel": "Revuelto",
         "name": "Lamborghini Revuelto",
@@ -231,6 +233,18 @@
         "power": "1015 PS",
         "highlight": "千匹马力插电混动新旗舰，保留高转 V12 声浪的同时开启兰博基尼电气化时代。",
         "modelUrl": "./models/lamborghini/revuelto.glb",
+        "demoUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/ToyCar/glTF-Binary/ToyCar.glb"
+      },
+      {
+        "id": "aventador",
+        "shortLabel": "Aventador",
+        "name": "Lamborghini Aventador",
+        "years": "2011–2022",
+        "variant": "LP 700-4 / SVJ",
+        "engine": "6.5L L539 自然吸气 V12",
+        "power": "700–770 PS",
+        "highlight": "碳纤维单体壳座舱搭配高转自吸 V12 与推杆式悬挂，SVJ 曾创下纽北量产车纪录。",
+        "modelUrl": "./models/lamborghini/aventador.glb",
         "demoUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/ToyCar/glTF-Binary/ToyCar.glb"
       }
     ]

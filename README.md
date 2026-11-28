@@ -34,3 +34,8 @@
 ```
 
 > 提示：单个 GitHub 仓库建议控制在 1GB 以内，单文件不超过 100MB；压缩后的单辆车模通常只有 3MB–10MB，非常适合 GitHub Pages 托管。
+
+## 4. 模型版权致谢
+
+- Porsche 911 Carrera 4S (`models/porsche-911/992.glb`)：Lionsharp Studios on Sketchfab（[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)）
+- Ferrari 458 Italia (`models/ferrari/458.glb`)：Three.js Examples（MIT）
