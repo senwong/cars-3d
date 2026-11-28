@@ -457,6 +457,7 @@ model-viewer {
   color: var(--accent-text);
 }
 
+.series-strip,
 .generation-strip {
   display: flex;
   gap: 0.5rem;
@@ -468,23 +469,53 @@ model-viewer {
 }
 
 @supports not (scrollbar-color: auto) {
+  .series-strip,
   .generation-strip {
     scrollbar-width: auto;
   }
 
+  .series-strip::-webkit-scrollbar,
   .generation-strip::-webkit-scrollbar {
     width: 8px;
     height: 8px;
   }
 
+  .series-strip::-webkit-scrollbar-thumb,
   .generation-strip::-webkit-scrollbar-thumb {
     background: var(--scrollbar-thumb);
     border-radius: 999px;
   }
 
+  .series-strip::-webkit-scrollbar-track,
   .generation-strip::-webkit-scrollbar-track {
     background: var(--scrollbar-track);
   }
+}
+
+.series-tab {
+  flex: 0 0 auto;
+  scroll-snap-align: start;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 0.875rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface-solid);
+  color: var(--text);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  white-space: nowrap;
+  transition:
+    border-color 0.15s ease,
+    background-color 0.15s ease,
+    color 0.15s ease;
+}
+
+.series-tab.is-selected {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--accent-text);
 }
 
 .gen-card {

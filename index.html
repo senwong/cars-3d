@@ -7,7 +7,7 @@
       content="width=device-width, initial-scale=1, viewport-fit=cover"
     />
     <meta name="color-scheme" content="light dark" />
-    <title>Porsche 911 历代 3D 展厅</title>
+    <title>汽车 3D 展厅</title>
     <link rel="stylesheet" href="./styles.css" />
     <script
       type="module"
@@ -19,9 +19,9 @@
     <div class="app-shell">
       <header class="top-bar">
         <div class="brand-group">
-          <span class="brand-badge" aria-hidden="true">911</span>
+          <span class="brand-badge" id="brand-badge" aria-hidden="true">CAR</span>
           <div class="brand-text">
-            <h1>Porsche 911 历代 3D 展厅</h1>
+            <h1>汽车 3D 展厅</h1>
             <p class="subtitle" id="current-model-subtitle">加载中…</p>
           </div>
         </div>
@@ -82,7 +82,7 @@
       <main class="stage-area">
         <model-viewer
           id="car-viewer"
-          alt="Porsche 911 三维模型"
+          alt="汽车三维模型"
           camera-controls
           touch-action="pan-y"
           auto-rotate
@@ -194,10 +194,18 @@
         </div>
 
         <div
+          class="series-strip"
+          id="series-strip"
+          role="region"
+          aria-label="汽车品牌与车系选择"
+          tabindex="0"
+        ></div>
+
+        <div
           class="generation-strip"
           id="generation-strip"
           role="region"
-          aria-label="Porsche 911 历代车型选择"
+          aria-label="车型与年代选择"
           tabindex="0"
         ></div>
       </footer>

@@ -3,7 +3,7 @@ set -euo pipefail
 
 if [[ $# -lt 2 ]]; then
   echo "用法: $0 <输入模型.glb> <输出模型.glb>"
-  echo "示例: $0 ~/Downloads/porsche_992_gt3.glb ./models/porsche-992.glb"
+  echo "示例: $0 ~/Downloads/porsche_992_gt3.glb ./models/porsche-911/992.glb"
   exit 1
 fi
 

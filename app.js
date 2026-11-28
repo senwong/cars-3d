@@ -1,4 +1,5 @@
 const viewer = document.getElementById("car-viewer");
+const brandBadgeEl = document.getElementById("brand-badge");
 const subtitleEl = document.getElementById("current-model-subtitle");
 const progressBar = document.getElementById("viewer-progress");
 const progressFill = document.getElementById("progress-fill");
@@ -16,11 +17,13 @@ const infoPower = document.getElementById("info-power");
 const infoFilename = document.getElementById("info-filename");
 const rotateToggleBtn = document.getElementById("rotate-toggle-btn");
 const localFileInput = document.getElementById("local-file-input");
+const seriesStrip = document.getElementById("series-strip");
 const generationStrip = document.getElementById("generation-strip");
 const presetButtons = Array.from(document.querySelectorAll("[data-orbit]"));
 
-let generations = [];
-let activeGeneration = null;
+let seriesList = [];
+let activeSeries = null;
+let activeModel = null;
 let usingDemoFallback = false;
 let noticeDismissed = false;
 let activeObjectUrl = null;
@@ -32,19 +35,19 @@ function revokeActiveObjectUrl() {
   }
 }
 
-function updateInfoPanel(gen) {
-  infoTitle.textContent = `${gen.name} (${gen.code})`;
-  infoYears.textContent = gen.years;
-  infoHighlight.textContent = gen.highlight;
-  infoVariant.textContent = gen.variant;
-  infoEngine.textContent = gen.engine;
-  infoPower.textContent = gen.power;
-  infoFilename.textContent = gen.modelUrl;
+function updateInfoPanel(model) {
+  infoTitle.textContent = model.name;
+  infoYears.textContent = model.years;
+  infoHighlight.textContent = model.highlight;
+  infoVariant.textContent = model.variant;
+  infoEngine.textContent = model.engine;
+  infoPower.textContent = model.power;
+  infoFilename.textContent = model.modelUrl;
 }
 
-function showDemoNotice(gen) {
+function showDemoNotice(model) {
   if (noticeDismissed) return;
-  demoNoticeText.textContent = `未找到 ${gen.modelUrl}，当前显示示例车模。将你的 .glb 放入 models/ 目录即可展示实车。`;
+  demoNoticeText.textContent = `未找到 ${model.modelUrl}，当前显示示例车模。将你的 .glb 放入对应目录即可展示实车。`;
   demoNotice.hidden = false;
 }
 
@@ -52,34 +55,65 @@ function hideDemoNotice() {
   demoNotice.hidden = true;
 }
 
-function renderGenerationStrip() {
+function renderSeriesStrip() {
   const fragment = document.createDocumentFragment();
-  for (const gen of generations) {
+  for (const series of seriesList) {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "series-tab";
+    btn.dataset.seriesId = series.id;
+    btn.setAttribute("aria-pressed", "false");
+    btn.textContent = series.label;
+    btn.addEventListener("click", () => selectSeries(series.id));
+    fragment.append(btn);
+  }
+  seriesStrip.replaceChildren(fragment);
+}
+
+function syncSeriesButtons(seriesId) {
+  const tabs = seriesStrip.querySelectorAll(".series-tab");
+  for (const tab of tabs) {
+    const selected = tab.dataset.seriesId === seriesId;
+    tab.classList.toggle("is-selected", selected);
+    tab.setAttribute("aria-pressed", String(selected));
+    if (selected) {
+      tab.scrollIntoView({
+        behavior: "smooth",
+        block: "nearest",
+        inline: "center",
+      });
+    }
+  }
+}
+
+function renderGenerationStrip(models) {
+  const fragment = document.createDocumentFragment();
+  for (const model of models) {
     const btn = document.createElement("button");
     btn.type = "button";
     btn.className = "gen-card";
-    btn.dataset.code = gen.code;
+    btn.dataset.modelId = model.id;
     btn.setAttribute("aria-pressed", "false");
 
     const codeSpan = document.createElement("span");
     codeSpan.className = "gen-code";
-    codeSpan.textContent = gen.shortLabel;
+    codeSpan.textContent = model.shortLabel;
 
     const yearsSpan = document.createElement("span");
     yearsSpan.className = "gen-years";
-    yearsSpan.textContent = gen.years;
+    yearsSpan.textContent = model.years;
 
     btn.append(codeSpan, yearsSpan);
-    btn.addEventListener("click", () => selectGeneration(gen.code));
+    btn.addEventListener("click", () => selectModel(model.id));
     fragment.append(btn);
   }
   generationStrip.replaceChildren(fragment);
 }
 
-function syncGenerationButtons(code) {
+function syncGenerationButtons(modelId) {
   const cards = generationStrip.querySelectorAll(".gen-card");
   for (const card of cards) {
-    const selected = card.dataset.code === code;
+    const selected = card.dataset.modelId === modelId;
     card.classList.toggle("is-selected", selected);
     card.setAttribute("aria-pressed", String(selected));
     if (selected) {
@@ -92,23 +126,38 @@ function syncGenerationButtons(code) {
   }
 }
 
-function selectGeneration(code) {
-  const gen = generations.find((item) => item.code === code);
-  if (!gen) return;
+function selectSeries(seriesId) {
+  const series = seriesList.find((item) => item.id === seriesId);
+  if (!series) return;
+
+  activeSeries = series;
+  brandBadgeEl.textContent = series.badge;
+  syncSeriesButtons(series.id);
+  renderGenerationStrip(series.models);
+
+  if (series.models.length > 0) {
+    selectModel(series.models[series.models.length - 1].id);
+  }
+}
+
+function selectModel(modelId) {
+  if (!activeSeries) return;
+  const model = activeSeries.models.find((item) => item.id === modelId);
+  if (!model) return;
 
   revokeActiveObjectUrl();
-  activeGeneration = gen;
+  activeModel = model;
   usingDemoFallback = false;
   hideDemoNotice();
 
-  subtitleEl.textContent = `${gen.years} · ${gen.variant}`;
-  viewer.setAttribute("alt", `${gen.name} (${gen.years}) 三维模型`);
-  updateInfoPanel(gen);
-  syncGenerationButtons(gen.code);
+  subtitleEl.textContent = `${activeSeries.label} · ${model.years} · ${model.variant}`;
+  viewer.setAttribute("alt", `${model.name} (${model.years}) 三维模型`);
+  updateInfoPanel(model);
+  syncGenerationButtons(model.id);
 
   progressBar.classList.remove("is-hidden");
   progressFill.style.inlineSize = "12%";
-  viewer.src = gen.modelUrl;
+  viewer.src = model.modelUrl;
 }
 
 viewer.addEventListener("progress", (event) => {
@@ -123,18 +172,18 @@ viewer.addEventListener("progress", (event) => {
 
 viewer.addEventListener("load", () => {
   progressBar.classList.add("is-hidden");
-  if (usingDemoFallback && activeGeneration) {
-    showDemoNotice(activeGeneration);
+  if (usingDemoFallback && activeModel) {
+    showDemoNotice(activeModel);
   }
 });
 
 viewer.addEventListener("error", () => {
-  if (!activeGeneration || usingDemoFallback) {
+  if (!activeModel || usingDemoFallback) {
     progressBar.classList.add("is-hidden");
     return;
   }
   usingDemoFallback = true;
-  viewer.src = activeGeneration.demoUrl;
+  viewer.src = activeModel.demoUrl;
 });
 
 for (const btn of presetButtons) {
@@ -193,10 +242,10 @@ async function init() {
     if (!response.ok) {
       throw new Error(`HTTP ${response.status}`);
     }
-    generations = await response.json();
-    renderGenerationStrip();
-    if (generations.length > 0) {
-      selectGeneration(generations[generations.length - 1].code);
+    seriesList = await response.json();
+    renderSeriesStrip();
+    if (seriesList.length > 0) {
+      selectSeries(seriesList[0].id);
     }
   } catch (error) {
     subtitleEl.textContent = "车型清单加载失败，请检查 data/models.json";

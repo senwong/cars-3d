@@ -1,4 +1,4 @@
-name: Deploy Porsche 911 3D Viewer to GitHub Pages
+name: Deploy Car 3D Showroom to GitHub Pages
 
 on:
   push:
