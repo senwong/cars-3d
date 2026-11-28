@@ -1,0 +1,98 @@
+[
+  {
+    "code": "901",
+    "shortLabel": "901 初代",
+    "name": "Porsche 911 Classic",
+    "years": "1964–1973",
+    "variant": "911 / Carrera RS 2.7",
+    "engine": "风冷水平对置六缸",
+    "power": "130–210 PS",
+    "highlight": "奠定 911 标志性蛙眼大灯、溜背车顶与后置风冷水平对置六缸布局的初代经典。",
+    "modelUrl": "./models/porsche-901.glb",
+    "demoUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/ToyCar/glTF-Binary/ToyCar.glb"
+  },
+  {
+    "code": "930",
+    "shortLabel": "930 Turbo",
+    "name": "Porsche 911 G-Model / 930",
+    "years": "1974–1989",
+    "variant": "930 Turbo 3.3",
+    "engine": "风冷涡轮增压六缸",
+    "power": "260–300 PS",
+    "highlight": "初代量产涡轮增压 911，以宽体后轮拱与标志性鲸尾大尾翼闻名于世。",
+    "modelUrl": "./models/porsche-930.glb",
+    "demoUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/ToyCar/glTF-Binary/ToyCar.glb"
+  },
+  {
+    "code": "964",
+    "shortLabel": "964",
+    "name": "Porsche 911 (964)",
+    "years": "1989–1994",
+    "variant": "Carrera 2 / RS / Turbo 3.6",
+    "engine": "3.6L 风冷六缸",
+    "power": "250–360 PS",
+    "highlight": "保留经典圆灯轮廓的同时引入全时四驱、ABS、助力转向与电动升降尾翼。",
+    "modelUrl": "./models/porsche-964.glb",
+    "demoUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/ToyCar/glTF-Binary/ToyCar.glb"
+  },
+  {
+    "code": "993",
+    "shortLabel": "993",
+    "name": "Porsche 911 (993)",
+    "years": "1994–1998",
+    "variant": "Carrera S / GT2 / Turbo",
+    "engine": "3.6L 末代风冷六缸",
+    "power": "272–450 PS",
+    "highlight": "最后一代风冷 911，流线型斜躺大灯与铝制多连杆后悬挂被无数车迷奉为巅峰。",
+    "modelUrl": "./models/porsche-993.glb",
+    "demoUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/ToyCar/glTF-Binary/ToyCar.glb"
+  },
+  {
+    "code": "996",
+    "shortLabel": "996",
+    "name": "Porsche 911 (996)",
+    "years": "1998–2004",
+    "variant": "Carrera / GT3 / Turbo",
+    "engine": "3.4–3.6L 首代水冷六缸",
+    "power": "300–483 PS",
+    "highlight": "首次全面转向水冷发动机，同时诞生了初代 GT3 与 GT2 高性能公路赛车。",
+    "modelUrl": "./models/porsche-996.glb",
+    "demoUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/ToyCar/glTF-Binary/ToyCar.glb"
+  },
+  {
+    "code": "997",
+    "shortLabel": "997",
+    "name": "Porsche 911 (997)",
+    "years": "2004–2012",
+    "variant": "GT3 RS 4.0 / Sport Classic",
+    "engine": "3.6–4.0L 水冷六缸",
+    "power": "325–620 PS",
+    "highlight": "回归经典圆形大灯设计，后期引入直喷发动机与 7 速 PDK 双离合变速箱。",
+    "modelUrl": "./models/porsche-997.glb",
+    "demoUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/ToyCar/glTF-Binary/ToyCar.glb"
+  },
+  {
+    "code": "991",
+    "shortLabel": "991",
+    "name": "Porsche 911 (991)",
+    "years": "2011–2019",
+    "variant": "911 R / GT2 RS / Speedster",
+    "engine": "3.0T / 3.8L / 4.0L 水冷",
+    "power": "350–700 PS",
+    "highlight": "全铝钢混合轻量化车身与更长轴距，后期 Carrera 全系迈入双涡轮时代。",
+    "modelUrl": "./models/porsche-991.glb",
+    "demoUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/ToyCar/glTF-Binary/ToyCar.glb"
+  },
+  {
+    "code": "992",
+    "shortLabel": "992 现款",
+    "name": "Porsche 911 (992)",
+    "years": "2019–至今",
+    "variant": "Carrera / Targa / GT3 RS",
+    "engine": "3.0T / 4.0L 自然吸气",
+    "power": "385–650 PS",
+    "highlight": "全系标配宽体车身与贯穿式尾灯，GT3 RS 更是将主动空气动力学推向极致。",
+    "modelUrl": "./models/porsche-992.glb",
+    "demoUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/ToyCar/glTF-Binary/ToyCar.glb"
+  }
+]

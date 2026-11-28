@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="color-scheme" content="light dark" />
+    <title>Porsche 911 历代 3D 展厅</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script
+      type="module"
+      src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"
+    ></script>
+    <script type="module" src="./app.js"></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="top-bar">
+        <div class="brand-group">
+          <span class="brand-badge" aria-hidden="true">911</span>
+          <div class="brand-text">
+            <h1>Porsche 911 历代 3D 展厅</h1>
+            <p class="subtitle" id="current-model-subtitle">加载中…</p>
+          </div>
+        </div>
+
+        <div class="top-actions">
+          <button
+            type="button"
+            class="icon-btn"
+            id="info-toggle-btn"
+            aria-label="展开或收起车型参数"
+            aria-expanded="false"
+            aria-controls="info-panel"
+          >
+            <svg
+              aria-hidden="true"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="12" cy="12" r="10"></circle>
+              <path d="M12 16v-4"></path>
+              <path d="M12 8h.01"></path>
+            </svg>
+          </button>
+
+          <label class="file-btn" title="从手机或电脑选择本地 .glb 模型预览">
+            <input
+              type="file"
+              id="local-file-input"
+              accept=".glb,.gltf"
+              aria-label="选择本地 GLB 或 GLTF 模型文件"
+            />
+            <svg
+              aria-hidden="true"
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="17 8 12 3 7 8"></polyline>
+              <line x1="12" y1="3" x2="12" y2="15"></line>
+            </svg>
+            <span>本地 .glb</span>
+          </label>
+        </div>
+      </header>
+
+      <main class="stage-area">
+        <model-viewer
+          id="car-viewer"
+          alt="Porsche 911 三维模型"
+          camera-controls
+          touch-action="pan-y"
+          auto-rotate
+          shadow-intensity="1"
+          exposure="1"
+          tone-mapping="neutral"
+          ar
+          ar-modes="webxr scene-viewer quick-look"
+          camera-orbit="35deg 75deg auto"
+          interaction-prompt="auto"
+        >
+          <div class="progress-bar" slot="progress-bar" id="viewer-progress">
+            <div class="progress-fill" id="progress-fill"></div>
+          </div>
+        </model-viewer>
+
+        <div
+          class="demo-notice"
+          id="demo-notice"
+          role="status"
+          aria-live="polite"
+          hidden
+        >
+          <p id="demo-notice-text"></p>
+          <button
+            type="button"
+            class="notice-close"
+            id="notice-close-btn"
+            aria-label="关闭提示"
+          >
+            <svg
+              aria-hidden="true"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+
+        <aside
+          class="info-panel"
+          id="info-panel"
+          aria-label="车型技术参数与历史"
+          hidden
+        >
+          <div class="info-header">
+            <h2 id="info-title">Porsche 911</h2>
+            <span class="info-years" id="info-years"></span>
+          </div>
+          <p class="info-highlight" id="info-highlight"></p>
+          <dl class="spec-grid">
+            <div class="spec-item">
+              <dt>代表版本</dt>
+              <dd id="info-variant"></dd>
+            </div>
+            <div class="spec-item">
+              <dt>动力 / 冷却</dt>
+              <dd id="info-engine"></dd>
+            </div>
+            <div class="spec-item">
+              <dt>最大马力</dt>
+              <dd id="info-power"></dd>
+            </div>
+            <div class="spec-item">
+              <dt>本地模型路径</dt>
+              <dd><code id="info-filename"></code></dd>
+            </div>
+          </dl>
+        </aside>
+      </main>
+
+      <footer class="bottom-dock">
+        <div class="controls-row" role="toolbar" aria-label="视角与旋转控制">
+          <div class="preset-group" role="group" aria-label="预设视角">
+            <button
+              type="button"
+              class="chip-btn is-active"
+              data-orbit="35deg 75deg auto"
+            >
+              3/4
+            </button>
+            <button type="button" class="chip-btn" data-orbit="90deg 85deg auto">
+              侧面
+            </button>
+            <button type="button" class="chip-btn" data-orbit="180deg 78deg auto">
+              车尾
+            </button>
+            <button type="button" class="chip-btn" data-orbit="0deg 25deg auto">
+              俯视
+            </button>
+          </div>
+
+          <button
+            type="button"
+            class="chip-btn is-active"
+            id="rotate-toggle-btn"
+            aria-pressed="true"
+          >
+            自动旋转
+          </button>
+        </div>
+
+        <div
+          class="generation-strip"
+          id="generation-strip"
+          role="region"
+          aria-label="Porsche 911 历代车型选择"
+          tabindex="0"
+        ></div>
+      </footer>
+    </div>
+  </body>
+</html>
