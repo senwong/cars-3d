@@ -174,7 +174,7 @@ function selectModel(modelId) {
   usingDemoFallback = false;
   hideDemoNotice();
 
-  subtitleEl.textContent = `${activeSeries.label} · ${model.years} · ${model.variant}`;
+  subtitleEl.textContent = `${model.shortLabel} · ${model.years}`;
   viewer.setAttribute("alt", `${model.name} (${model.years}) 三维模型`);
   updateInfoPanel(model);
   syncGenerationButtons(model.id);
