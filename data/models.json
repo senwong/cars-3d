@@ -30,18 +30,6 @@
         "demoUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/ToyCar/glTF-Binary/ToyCar.glb"
       },
       {
-        "id": "964",
-        "shortLabel": "964",
-        "name": "Porsche 911 (964)",
-        "years": "1989–1994",
-        "variant": "Carrera 2 / RS / Turbo 3.6",
-        "engine": "3.6L 风冷六缸",
-        "power": "250–360 PS",
-        "highlight": "保留经典圆灯轮廓的同时引入全时四驱、ABS、助力转向与电动升降尾翼。",
-        "modelUrl": "./models/porsche-911/964.glb",
-        "demoUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/ToyCar/glTF-Binary/ToyCar.glb"
-      },
-      {
         "id": "993",
         "shortLabel": "993",
         "name": "Porsche 911 (993)",
@@ -54,52 +42,64 @@
         "demoUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/ToyCar/glTF-Binary/ToyCar.glb"
       },
       {
-        "id": "996",
-        "shortLabel": "996",
-        "name": "Porsche 911 (996)",
-        "years": "1998–2004",
-        "variant": "Carrera / GT3 / Turbo",
-        "engine": "3.4–3.6L 首代水冷六缸",
-        "power": "300–483 PS",
-        "highlight": "首次全面转向水冷发动机，同时诞生了初代 GT3 与 GT2 高性能公路赛车。",
-        "modelUrl": "./models/porsche-911/996.glb",
-        "demoUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/ToyCar/glTF-Binary/ToyCar.glb"
-      },
-      {
-        "id": "997",
-        "shortLabel": "997",
-        "name": "Porsche 911 (997)",
-        "years": "2004–2012",
-        "variant": "GT3 RS 4.0 / Sport Classic",
-        "engine": "3.6–4.0L 水冷六缸",
-        "power": "325–620 PS",
-        "highlight": "回归经典圆形大灯设计，后期引入直喷发动机与 7 速 PDK 双离合变速箱。",
-        "modelUrl": "./models/porsche-911/997.glb",
+        "id": "turbo",
+        "shortLabel": "911 Turbo",
+        "name": "Porsche 911 Turbo",
+        "years": "1995–2019",
+        "variant": "Turbo / Turbo S",
+        "engine": "双涡轮增压水平对置六缸",
+        "power": "408–580 PS",
+        "highlight": "四驱与双涡轮增压的完美结合，兼具日常舒适性与超级跑车级直线加速实力。",
+        "modelUrl": "./models/porsche-911/turbo.glb",
         "demoUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/ToyCar/glTF-Binary/ToyCar.glb"
       },
       {
         "id": "991",
-        "shortLabel": "991",
-        "name": "Porsche 911 (991)",
-        "years": "2011–2019",
-        "variant": "911 R / GT2 RS / Speedster",
-        "engine": "3.0T / 3.8L / 4.0L 水冷",
-        "power": "350–700 PS",
-        "highlight": "全铝钢混合轻量化车身与更长轴距，后期 Carrera 全系迈入双涡轮时代。",
+        "shortLabel": "991 GT3 RS",
+        "name": "Porsche 911 (991) GT3 RS",
+        "years": "2015–2019",
+        "variant": "991.1 / 991.2 GT3 RS",
+        "engine": "4.0L 高转自然吸气",
+        "power": "500–520 PS",
+        "highlight": "全铝钢混合轻量化车身配合前翼子板鲨鱼鳃导流孔与高转自吸发动机，赛道表现极佳。",
         "modelUrl": "./models/porsche-911/991.glb",
         "demoUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/ToyCar/glTF-Binary/ToyCar.glb"
       },
       {
+        "id": "gt2rs",
+        "shortLabel": "991 GT2 RS",
+        "name": "Porsche 911 GT2 RS",
+        "years": "2017–2019",
+        "variant": "991.2 GT2 RS Weissach",
+        "engine": "3.8L 双涡轮增压六缸",
+        "power": "700 PS",
+        "highlight": "水冷 911 时代最强后驱猛兽，曾凭借 6 分 47 秒成绩刷新纽博格林北环量产车纪录。",
+        "modelUrl": "./models/porsche-911/gt2rs.glb",
+        "demoUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/ToyCar/glTF-Binary/ToyCar.glb"
+      },
+      {
         "id": "992",
-        "shortLabel": "992 现款",
+        "shortLabel": "992 Carrera",
         "name": "Porsche 911 (992)",
         "years": "2019–至今",
-        "variant": "Carrera 4S / Targa / GT3 RS",
-        "engine": "3.0T / 4.0L 自然吸气",
-        "power": "385–650 PS",
-        "highlight": "全系标配宽体车身与贯穿式尾灯，GT3 RS 更是将主动空气动力学推向极致。",
+        "variant": "Carrera 4S / Targa",
+        "engine": "3.0T 双涡轮增压六缸",
+        "power": "385–450 PS",
+        "highlight": "全系标配宽体车身与贯穿式尾灯，将经典 911 轮廓与现代数字化座舱融为一体。",
         "modelUrl": "./models/porsche-911/992.glb",
         "credit": "Lionsharp Studios (Sketchfab, CC BY-SA 4.0)",
+        "demoUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/ToyCar/glTF-Binary/ToyCar.glb"
+      },
+      {
+        "id": "992-gt3rs",
+        "shortLabel": "992 GT3 RS",
+        "name": "Porsche 911 (992) GT3 RS",
+        "years": "2022–至今",
+        "variant": "992 GT3 RS Weissach",
+        "engine": "4.0L 自然吸气水平对置六缸",
+        "power": "525 PS",
+        "highlight": "配备 F1 级别 DRS 主动式鹅颈大尾翼与中央散热布局，将公路合法赛车空气动力学推向极致。",
+        "modelUrl": "./models/porsche-911/992-gt3rs.glb",
         "demoUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/ToyCar/glTF-Binary/ToyCar.glb"
       }
     ]
@@ -110,42 +110,6 @@
     "label": "Ferrari",
     "badge": "FR",
     "models": [
-      {
-        "id": "f40",
-        "shortLabel": "F40",
-        "name": "Ferrari F40",
-        "years": "1987–1992",
-        "variant": "F40",
-        "engine": "2.9L 双涡轮增压 V8",
-        "power": "478 PS",
-        "highlight": "恩佐·法拉利生前亲自批准的最后一款旗舰超跑，纯粹轻量化碳纤维与凯夫拉车身。",
-        "modelUrl": "./models/ferrari/f40.glb",
-        "demoUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/ToyCar/glTF-Binary/ToyCar.glb"
-      },
-      {
-        "id": "laferrari",
-        "shortLabel": "LaFerrari",
-        "name": "Ferrari LaFerrari",
-        "years": "2013–2018",
-        "variant": "LaFerrari / Aperta",
-        "engine": "6.3L V12 + HY-KERS 混动",
-        "power": "963 PS",
-        "highlight": "法拉利首款混合动力旗舰超跑，将 F1 动能回收技术与高转自然吸气 V12 结合。",
-        "modelUrl": "./models/ferrari/laferrari.glb",
-        "demoUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/ToyCar/glTF-Binary/ToyCar.glb"
-      },
-      {
-        "id": "296-gtb",
-        "shortLabel": "296 GTB",
-        "name": "Ferrari 296 GTB",
-        "years": "2022–至今",
-        "variant": "296 GTB / Assetto Fiorano",
-        "engine": "3.0L 120° V6 插电混动",
-        "power": "830 PS",
-        "highlight": "紧凑中置后驱比例致敬经典 250 LM，首次在法拉利公路跑车上采用 V6 混动架构。",
-        "modelUrl": "./models/ferrari/296-gtb.glb",
-        "demoUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/ToyCar/glTF-Binary/ToyCar.glb"
-      },
       {
         "id": "458",
         "shortLabel": "458 Italia",
@@ -168,32 +132,8 @@
     "badge": "GTR",
     "models": [
       {
-        "id": "r32",
-        "shortLabel": "R32",
-        "name": "Skyline GT-R (BNR32)",
-        "years": "1989–1994",
-        "variant": "V-Spec II",
-        "engine": "2.6L RB26DETT 直列六缸",
-        "power": "280 PS",
-        "highlight": "凭借 ATTESA E-TS 四驱系统横扫国内外房车赛场，赢得“哥斯拉”传奇称号。",
-        "modelUrl": "./models/nissan-gtr/r32.glb",
-        "demoUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/ToyCar/glTF-Binary/ToyCar.glb"
-      },
-      {
-        "id": "r34",
-        "shortLabel": "R34",
-        "name": "Skyline GT-R (BNR34)",
-        "years": "1999–2002",
-        "variant": "V-Spec II Nür / Z-Tune",
-        "engine": "2.6L RB26DETT 双涡轮",
-        "power": "280–500 PS",
-        "highlight": "Skyline GT-R 时代的巅峰之作，紧凑凶悍的车身与中控多功能行车电脑成为时代符号。",
-        "modelUrl": "./models/nissan-gtr/r34.glb",
-        "demoUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/ToyCar/glTF-Binary/ToyCar.glb"
-      },
-      {
         "id": "r35",
-        "shortLabel": "R35",
+        "shortLabel": "GT-R R35",
         "name": "Nissan GT-R (R35)",
         "years": "2007–至今",
         "variant": "NISMO / Track Edition",
@@ -212,30 +152,6 @@
     "badge": "LMB",
     "models": [
       {
-        "id": "countach",
-        "shortLabel": "Countach",
-        "name": "Lamborghini Countach",
-        "years": "1974–1990",
-        "variant": "LP400 / 25th Anniversary",
-        "engine": "4.0–5.2L 自然吸气 V12",
-        "power": "375–455 PS",
-        "highlight": "楔形车身与剪刀门的奠基之作，彻底定义了后世兰博基尼旗舰跑车的视觉基因。",
-        "modelUrl": "./models/lamborghini/countach.glb",
-        "demoUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/ToyCar/glTF-Binary/ToyCar.glb"
-      },
-      {
-        "id": "revuelto",
-        "shortLabel": "Revuelto",
-        "name": "Lamborghini Revuelto",
-        "years": "2023–至今",
-        "variant": "Revuelto HPEV",
-        "engine": "6.5L V12 + 三电机插混",
-        "power": "1015 PS",
-        "highlight": "千匹马力插电混动新旗舰，保留高转 V12 声浪的同时开启兰博基尼电气化时代。",
-        "modelUrl": "./models/lamborghini/revuelto.glb",
-        "demoUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/ToyCar/glTF-Binary/ToyCar.glb"
-      },
-      {
         "id": "aventador",
         "shortLabel": "Aventador",
         "name": "Lamborghini Aventador",
@@ -245,6 +161,26 @@
         "power": "700–770 PS",
         "highlight": "碳纤维单体壳座舱搭配高转自吸 V12 与推杆式悬挂，SVJ 曾创下纽北量产车纪录。",
         "modelUrl": "./models/lamborghini/aventador.glb",
+        "demoUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/ToyCar/glTF-Binary/ToyCar.glb"
+      }
+    ]
+  },
+  {
+    "id": "bmw-m",
+    "brand": "BMW",
+    "label": "BMW M",
+    "badge": "M4",
+    "models": [
+      {
+        "id": "m4",
+        "shortLabel": "M4 Competition",
+        "name": "BMW M4 Competition",
+        "years": "2021–至今",
+        "variant": "G82 M4 Competition",
+        "engine": "3.0L S58 双涡轮直列六缸",
+        "power": "510 PS",
+        "highlight": "搭载高强度 S58 双涡轮直列六缸引擎与 M xDrive 四驱系统，兼顾街道与赛道性能。",
+        "modelUrl": "./models/bmw/m4.glb",
         "demoUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/ToyCar/glTF-Binary/ToyCar.glb"
       }
     ]
