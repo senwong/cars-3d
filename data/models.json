@@ -74,8 +74,8 @@
         "tags": ["首次水冷化", "初代 GT3 诞生", "荷包蛋大灯"],
         "highlight": "911 史上最具转折意义的一代：为满足排放与性能需求首次全面转向水冷发动机，并诞生了初代 GT3 与 GT2 公路赛车；争议性的“荷包蛋”一体大灯如今也成为独特的时代印记。",
         "modelUrl": "./models/porsche-911/996.glb",
-        "credit": "Tyler_Dave (Sketchfab, CC-BY 4.0)",
-        "demoUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/ToyCar/glTF-Binary/ToyCar.glb"
+        "demoUrl": "./models/porsche-911/turbo.glb",
+        "isPlaceholderModel": true
       },
       {
         "id": "997",
