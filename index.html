@@ -8,12 +8,12 @@
     />
     <meta name="color-scheme" content="light dark" />
     <title>汽车 3D 展厅</title>
-    <link rel="stylesheet" href="./styles.css?v=2" />
+    <link rel="stylesheet" href="./styles.css?v=3" />
     <script
       type="module"
       src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"
     ></script>
-    <script type="module" src="./app.js"></script>
+    <script type="module" src="./app.js?v=3"></script>
   </head>
   <body>
     <div class="app-shell">
@@ -27,31 +27,6 @@
         </div>
 
         <div class="top-actions">
-          <button
-            type="button"
-            class="icon-btn"
-            id="info-toggle-btn"
-            aria-label="展开或收起车型参数"
-            aria-expanded="false"
-            aria-controls="info-panel"
-          >
-            <svg
-              aria-hidden="true"
-              width="20"
-              height="20"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-            >
-              <circle cx="12" cy="12" r="10"></circle>
-              <path d="M12 16v-4"></path>
-              <path d="M12 8h.01"></path>
-            </svg>
-          </button>
-
           <label class="file-btn" title="从手机或电脑选择本地 .glb 模型预览">
             <input
               type="file"
@@ -137,10 +112,38 @@
           hidden
         >
           <div class="info-header">
-            <h2 id="info-title">Porsche 911</h2>
-            <span class="info-years" id="info-years"></span>
+            <div class="info-title-group">
+              <span class="info-era" id="info-era"></span>
+              <h2 id="info-title">汽车三维模型</h2>
+              <span class="info-years" id="info-years"></span>
+            </div>
+            <button
+              type="button"
+              class="info-close-btn"
+              id="info-close-btn"
+              aria-label="关闭车型特点"
+            >
+              <svg
+                aria-hidden="true"
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+              </svg>
+            </button>
           </div>
-          <p class="info-highlight" id="info-highlight"></p>
+          <div class="info-tags" id="info-tags"></div>
+          <div class="info-story">
+            <h3>历史地位与核心特点</h3>
+            <p class="info-highlight" id="info-highlight"></p>
+          </div>
           <dl class="spec-grid">
             <div class="spec-item">
               <dt>代表版本</dt>
@@ -155,7 +158,7 @@
               <dd id="info-power"></dd>
             </div>
             <div class="spec-item">
-              <dt>本地模型路径</dt>
+              <dt>模型文件</dt>
               <dd><code id="info-filename"></code></dd>
             </div>
           </dl>
@@ -183,14 +186,25 @@
             </button>
           </div>
 
-          <button
-            type="button"
-            class="chip-btn is-active"
-            id="rotate-toggle-btn"
-            aria-pressed="true"
-          >
-            自动旋转
-          </button>
+          <div class="controls-actions">
+            <button
+              type="button"
+              class="chip-btn"
+              id="info-toggle-btn"
+              aria-expanded="false"
+              aria-controls="info-panel"
+            >
+              车型特点
+            </button>
+            <button
+              type="button"
+              class="chip-btn is-active"
+              id="rotate-toggle-btn"
+              aria-pressed="true"
+            >
+              自动旋转
+            </button>
+          </div>
         </div>
 
         <div

@@ -7,9 +7,12 @@ const demoNotice = document.getElementById("demo-notice");
 const demoNoticeText = document.getElementById("demo-notice-text");
 const noticeCloseBtn = document.getElementById("notice-close-btn");
 const infoToggleBtn = document.getElementById("info-toggle-btn");
+const infoCloseBtn = document.getElementById("info-close-btn");
 const infoPanel = document.getElementById("info-panel");
+const infoEra = document.getElementById("info-era");
 const infoTitle = document.getElementById("info-title");
 const infoYears = document.getElementById("info-years");
+const infoTags = document.getElementById("info-tags");
 const infoHighlight = document.getElementById("info-highlight");
 const infoVariant = document.getElementById("info-variant");
 const infoEngine = document.getElementById("info-engine");
@@ -36,6 +39,8 @@ function revokeActiveObjectUrl() {
 }
 
 function updateInfoPanel(model) {
+  infoEra.textContent = model.era || "";
+  infoEra.hidden = !model.era;
   infoTitle.textContent = model.name;
   infoYears.textContent = model.years;
   infoHighlight.textContent = model.highlight;
@@ -43,16 +48,35 @@ function updateInfoPanel(model) {
   infoEngine.textContent = model.engine;
   infoPower.textContent = model.power;
   infoFilename.textContent = model.modelUrl;
+
+  const tagFragment = document.createDocumentFragment();
+  for (const tag of model.tags || []) {
+    const span = document.createElement("span");
+    span.className = "info-tag";
+    span.textContent = tag;
+    tagFragment.append(span);
+  }
+  infoTags.replaceChildren(tagFragment);
 }
 
 function showDemoNotice(model) {
   if (noticeDismissed) return;
-  demoNoticeText.textContent = `未找到 ${model.modelUrl}，当前显示示例车模。将你的 .glb 放入对应目录即可展示实车。`;
+  if (model.isPlaceholderModel) {
+    demoNoticeText.textContent = `${model.shortLabel} 专属模型暂缺，当前以相近世代 911 展示；将实车放入 ${model.modelUrl} 即可自动替换。`;
+  } else {
+    demoNoticeText.textContent = `未找到 ${model.modelUrl}，当前显示示例车模。将你的 .glb 放入对应目录即可展示实车。`;
+  }
   demoNotice.hidden = false;
 }
 
 function hideDemoNotice() {
   demoNotice.hidden = true;
+}
+
+function setInfoPanelOpen(open) {
+  infoPanel.hidden = !open;
+  infoToggleBtn.classList.toggle("is-active", open);
+  infoToggleBtn.setAttribute("aria-expanded", String(open));
 }
 
 function renderSeriesStrip() {
@@ -210,9 +234,11 @@ rotateToggleBtn.addEventListener("click", () => {
 });
 
 infoToggleBtn.addEventListener("click", () => {
-  const willOpen = infoPanel.hidden;
-  infoPanel.hidden = !willOpen;
-  infoToggleBtn.setAttribute("aria-expanded", String(willOpen));
+  setInfoPanelOpen(infoPanel.hidden);
+});
+
+infoCloseBtn.addEventListener("click", () => {
+  setInfoPanelOpen(false);
 });
 
 noticeCloseBtn.addEventListener("click", () => {
