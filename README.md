@@ -18,7 +18,7 @@
 
 所有车型均已内置经过 Draco + WebP 压缩的真实 `.glb` 模型（总计约 17.35 MB），按 `models/<车系>/<车型>.glb` 分类存放：
 
-- **Porsche 911** (`models/porsche-911/`)：`901.glb`、`930.glb`、`993.glb`、`turbo.glb`、`991.glb`、`gt2rs.glb`、`992.glb`、`992-gt3rs.glb`（`964`、`996` 与 `997` 暂以相近世代 911 展示）
+- **Porsche 911** (`models/porsche-911/`)：`901.glb`、`930.glb`、`993.glb`、`991-carrera.glb`、`991.glb`、`gt2rs.glb`、`992-turbo-s.glb`、`992-gt3rs.glb`（`964`、`996` 与 `997` 暂以相近世代 911 展示）
 - **Ferrari** (`models/ferrari/`)：`458.glb`
 - **Nissan GT-R** (`models/nissan-gtr/`)：`r35.glb`
 - **Lamborghini** (`models/lamborghini/`)：`aventador.glb`
@@ -38,5 +38,5 @@
 
 ## 4. 模型版权致谢
 
-- Porsche 911 Carrera 4S (`models/porsche-911/992.glb`)：Lionsharp Studios on Sketchfab（[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)）
+- Porsche 911 (991) Carrera 4S (`models/porsche-911/991-carrera.glb`)：Lionsharp Studios on Sketchfab（[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)）
 - Ferrari 458 Italia (`models/ferrari/458.glb`)：Three.js Examples（MIT）
